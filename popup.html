@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>Time-Travel Debugger</title>
+  <link rel="stylesheet" href="popup.css"/>
+</head>
+<body>
+  <div id="controls">
+    <button id="start">Start Debugging</button>
+    <button id="step-back" disabled>&lt;</button>
+    <button id="step-forward" disabled>&gt;</button>
+    <button id="pause" disabled>Pause</button>
+    <button id="resume" disabled>Resume</button>
+    <button id="stop" disabled>Stop</button>
+  </div>
+  <div id="timeline"></div>
+  <div id="states">
+    <div id="callstack-section">
+      <h3>Call Stack</h3>
+      <ul id="callstack"></ul>
+    </div>
+    <div id="variables-section">
+      <h3>Variables</h3>
+      <pre id="variables"></pre>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Time-Travel Debugger for JavaScript",
+  "version": "1.0",
+  "description": "Step backward and forward through JS code execution. Visualize variable states and call stacks in Chrome.",
+  "permissions": [
+    "debugger",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Time-Travel Debugger"
+  },
+  "devtools_page": "devtools.html"
+}
